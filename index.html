@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light/Dark Theme Switcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to My Themed Page</h1>
+    <p>This is a paragraph demonstrating the text color change. You can switch between light and dark themes using the buttons below. We'll implement this using two different JavaScript methods.</p>
+
+     <h2>Method A: Direct Style Manipulation</h2>
+    <div class="theme-buttons">
+        <button id="lightThemeBtnA">Light Theme (Method A)</button>
+        <button id="darkThemeBtnA">Dark Theme (Method A)</button>
+    </div>
+
+    <h2>Method B: CSS Class Switching</h2>
+    <p>This method applies a 'dark-theme' class to the body to change styles.</p>
+    <div class="theme-buttons">
+        <button id="lightThemeBtnB">Light Theme (Method B)</button>
+        <button id="darkThemeBtnB">Dark Theme (Method B)</button>
+    </div>
+
+    <script>
+
+        // --- Method A: Directly Manipulating Style Properties ---
+        document.getElementById('lightThemeBtnA').onclick = function() {
+            document.body.style.backgroundColor = '#f0f0f0'; // Light background
+            document.body.style.color = '#333'; // Dark text
+            document.querySelector('h1').style.color = '#222';
+            document.querySelector('h2').style.color = '#222'; // Also change H2 for consistency
+        };
+
+        document.getElementById('darkThemeBtnA').onclick = function() {
+            document.body.style.backgroundColor = '#333'; // Dark background
+            document.body.style.color = '#f0f0f0'; // Light text
+            document.querySelector('h1').style.color = '#eee';
+            document.querySelector('h2').style.color = '#eee'; // Also change H2 for consistency
+        };
+
+        // --- Method B: Switching CSS Classes ---
+        document.getElementById('lightThemeBtnB').onclick = function() {
+            document.body.classList.remove('dark-theme'); 
+        };
+
+        document.getElementById('darkThemeBtnB').onclick = function() {
+            document.body.classList.add('dark-theme'); 
+        };
+    </script>
+</body>
+</html>

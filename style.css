@@ -1,0 +1,45 @@
+body{
+font-family: Arial, sans-serif;
+margin: 20px;
+padding: 0;
+background-color: #f0f0f0; /* Light background */
+color: #333; /* Dark text */
+transition: background-color 0.3s, color 0.3s; /* Smooth transition */
+}
+
+h1{
+color: #222;
+}
+
+/* Dark Theme Styles (for Method B) */
+body.dark-theme{
+background-color: #333; /* Dark background */
+color: #f0f0f0; /* Light text */
+}
+
+body.dark-theme h1{
+color: #eee;
+}
+
+.theme-buttons button{
+padding: 10px 15px;
+margin-right: 10px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.theme-buttons button:hover{
+opacity: 0.9;
+}
+
+#lightThemeBtnA, #lightThemeBtnB{
+background-color: #add8e6; /* Light blue */
+color: #333;
+}
+
+#darkThemeBtnA, #darkThemeBtnB {
+background-color: #444; /* Dark grey */
+color: #f0f0f0;
+}
